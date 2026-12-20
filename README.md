@@ -7,14 +7,14 @@ of AWS for cloud infrastructure.
 
 | Section | Topic | Status |
 | --- | --- | --- |
-| 1 | [Deploying Infrastructure with Terraform](<./Section 1 - Deploying Infrastructure with Terraform/README.md>) | Previously committed exercises |
+| 1 | [Deploying Infrastructure with Terraform](<./Section 1 - Deploying Infrastructure with Terraform/README.md>) | First two exercises |
 | 2 | [Read, Generate, Modify Configurations](<./Section 2 - Read, Generate, Modify Configurations/README.md>) | Next exercises |
 
 ## Working with practicals
 
 - Keep each practical in its own `tf-learningNN` folder.
-- Existing published exercises belong to Section 1; new exercises start in
-  Section 2, continuing the exercise numbering.
+- Exercises `tf-learning01` and `tf-learning02` belong to Section 1. New exercises
+  start in Section 2 with `tf-learning03`, continuing the exercise numbering.
 - Run Terraform inside the practical's folder, not the repository root or a
   section folder.
 - Local Terraform state, provider caches, saved plans, variable values, and
