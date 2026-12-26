@@ -25,3 +25,8 @@ override.tf
 override.tf.json
 *_override.tf
 *_override.tf.json
+
+practical/*
+
+# Local course material
+/Terraform+Notes+PPT+4th+January+2026+-+KPLABS (2).pdf
