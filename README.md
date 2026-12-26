@@ -12,11 +12,13 @@ of AWS for cloud infrastructure.
 
 ## Working with practicals
 
-- Keep each practical in its own `tf-learningNN` folder.
+- Section folders contain reference code for reading and learning.
 - Exercises `tf-learning01` and `tf-learning02` belong to Section 1. New exercises
   start in Section 2 with `tf-learning03`, continuing the exercise numbering.
-- Run Terraform inside the practical's folder, not the repository root or a
-  section folder.
+- Run Terraform only from the local `practical` folder, which is ignored by Git.
+- Reference folders omit generated provider caches and lock files. The active
+  local practical retains its provider configuration and lock file; recreate
+  its cache with `terraform init` when needed.
 - Local Terraform state, provider caches, saved plans, variable values, and
   private keys must not be committed.
 - Review changes before applying or destroying resources. The first practical

@@ -1,7 +1,6 @@
 # Section 1 - Deploying Infrastructure with Terraform
 
-The introductory practicals are grouped in this section without changing
-their Terraform configuration.
+The introductory source examples are grouped in this section for reference.
 
 ## Practical index
 
@@ -16,11 +15,9 @@ their Terraform configuration.
   commented examples for networking and a Linux virtual machine.
 - [GitHub configuration](./tf-learning01/github.tf): the Terraform-managed
   learning repository.
-- [Provider lock file](./tf-learning01/.terraform.lock.hcl): the existing provider
-  version selections.
-
-Run Terraform from each practical's own folder. Local state and provider caches
-remain with their practicals and are not published.
+Run actual Terraform practicals from the local `practical` folder. Generated
+provider caches and lock files are omitted from these reference folders.
+Existing local state files remain private and are not published.
 
 The GitHub provider currently contains owner and token placeholders. Configure
 authentication securely before using it; never commit a real token.
@@ -32,7 +29,4 @@ repository as well as Azure resources.
 
 - [Azure configuration](./tf-learning02/main.tf): an Azure resource group in
   South India, with commented networking and Linux virtual machine examples.
-- [Provider lock file](./tf-learning02/.terraform.lock.hcl): the existing AzureRM
-  provider version selection.
-
 [Back to the course index](../README.md)
