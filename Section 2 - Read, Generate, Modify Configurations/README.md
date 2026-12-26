@@ -8,6 +8,8 @@ Azure equivalents where cloud resources are needed.
 The current Azure practical covers networking, NSG rules, public IP associations,
 resource attributes, and outputs.
 
+- [Variable demo](./variable-demo/): A standalone NSG practical using input variables.
+
 For future practicals, use separate `tf-learningNN` folders, starting with
 `tf-learning03`. Keep state and credentials out of Git.
 
@@ -35,5 +37,24 @@ display outputs, and its public IP is not associated with the VM.
 After applying, use `terraform output -raw vm_public_ip` to see the address.
 The public IP does not open ports or install a web server; NSG rules still apply.
 The VM and public IP resources can incur charges after deployment.
+
+## Variable demo
+
+[central-file.tf](./variable-demo/central-file.tf) declares the location, resource
+names, web ports, and allowed web source. [variable-demo.tf](./variable-demo/variable-demo.tf)
+configures AzureRM and creates a resource group, NSG, inbound web allow rule, and
+outbound SSH deny rule.
+
+This folder has its own Terraform module and state. It does not load the parent
+folder's configuration or associate its NSG with an existing VM, NIC, or subnet.
+Azure authentication and subscription selection must be configured locally.
+
+Run from this section's folder:
+
+```powershell
+terraform -chdir=variable-demo init
+terraform -chdir=variable-demo validate
+terraform -chdir=variable-demo plan
+```
 
 [Back to the course index](../README.md)
